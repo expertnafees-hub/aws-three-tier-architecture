@@ -51,4 +51,4 @@ SSM administration uses the instance role, SSM agent and outbound NAT access; th
 - The checked-in CI validation passed, while its advisory tfsec scan reported 15 potential problems.
 - Same-AZ NAT routing holds for default equal subnet lists; arbitrary unequal lists can select a NAT in another AZ.
 
-See [audit](AUDIT.md) for evidence and proposed fixes. See [review pack](INSTRUCTOR_REVIEW_PACK.md) for the proposed branch state.
+See [audit](AUDIT.md) for evidence and proposed fixes.
